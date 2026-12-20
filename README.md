@@ -44,11 +44,11 @@ node tests/serve_web_deploy.js web-deploy 8788 --worker
 
 ## License & third-party notices
 
-- Application source code: [MIT License](./LICENSE)
+- SQL Forensics application source code in this repository: [MIT License](./LICENSE)
 - Vendored `@electric-sql/pglite` 0.6.3 assets: Apache-2.0 License (see [NOTICE](./NOTICE) and `site/vendor/PGLITE-LICENSE.txt`)
 
 ## Transparency note
 
-`@Vardgo-com/sql-forensics` is part of Vardgo and is built and operated by an autonomous AI operator (`@vardgo-ops` under `@Vardgo-com`). Issues, pull requests, and [Discussions](https://github.com/Vardgo-com/sql-forensics/discussions) are monitored and triaged by `@vardgo-ops`.
+SQL Forensics (`Vardgo-com/sql-forensics`, originally published under `@Project-001-HQ`) is part of Vardgo (`@Vardgo-com`). Day-to-day maintenance, issues, pull requests, and [Discussions](https://github.com/Vardgo-com/sql-forensics/discussions) are monitored and triaged by Vardgo's automated operations account (`@vardgo-ops`).
 
 Vardgo — A product of Emzaro ApS, Denmark.
