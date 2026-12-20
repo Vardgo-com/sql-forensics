@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>SQL Forensics - local private test build</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>SQL Forensics: production incident practice</h1>
+  <p>Three SQL/PostgreSQL troubleshooting scenarios graded by a real PostgreSQL engine running in your browser.</p>
+</header>
+<div class="notice" role="note"><strong>Local private test build.</strong> Not published. No accounts, no tracking, no personal data: nothing you type or answer leaves this page.</div>
+<nav class="tabs" id="tabs" role="tablist" aria-label="Scenarios"></nav>
+<main>
+  <div class="layout">
+    <section class="panel" aria-labelledby="title">
+      <h2 id="title">Loading&hellip;</h2>
+      <p class="status loading" id="engine-status">Loading engine&hellip;</p>
+      <div id="brief"></div>
+      <h3>Schema</h3>
+      <ul class="schema" id="schema"></ul>
+      <h3>Incident snapshot (live from the database)</h3>
+      <div id="preview"></div>
+    </section>
+    <section class="panel" aria-label="SQL workspace">
+      <h3>SQL console</h3>
+      <label for="editor" class="muted">Write diagnostic queries and repair statements (Ctrl/Cmd + Enter runs).</label>
+      <textarea id="editor" spellcheck="false" placeholder="SELECT ...;&#10;-- investigate first, then repair"></textarea>
+      <div class="buttons">
+        <button type="button" class="action primary" id="run-btn">Run SQL</button>
+        <button type="button" class="action" id="check-btn">Check solution</button>
+        <button type="button" class="action" id="hint-btn" aria-expanded="false" aria-controls="hint">Show hint</button>
+        <button type="button" class="action" id="reset-btn">Reset scenario</button>
+      </div>
+      <div class="hint" id="hint" hidden></div>
+      <h3>Results</h3>
+      <div id="results"></div>
+      <div id="grade" aria-live="polite"></div>
+      <div id="feedback-slot"></div>
+    </section>
+  </div>
+</main>
+<footer>
+  <section class="privacy" id="privacy" aria-labelledby="privacy-title">
+    <h2 id="privacy-title">Privacy &amp; Licensing</h2>
+    <ul>
+      <li><strong>Zero cookies.</strong> This page sets no cookies.</li>
+      <li><strong>Zero browser storage (no localStorage, no sessionStorage).</strong> Nothing is stored in your browser; progress resets when you reload.</li>
+      <li><strong>Zero IP or personal-data storage.</strong> No accounts, no names, no email addresses, no identifiers. Your SQL stays in this tab.</li>
+      <li><strong>Anonymous aggregate counters (only when telemetry is enabled):</strong> page loads; scenario starts, failed checks and passes (passes carry coarse attempts and hints buckets); how many scenarios were passed in one page load (1, 2 or 3); optional fidelity and willingness-to-pay poll answers, each tagged <em>passed</em> or <em>unsolved</em>; challenge-link copies; engine load errors; and a coarse channel tag (hn, devto, reddit, github, pglite, awesome, search, directory, share, direct, internal or other) derived from the link you followed. Only daily totals are kept. <span id="telemetry-state">Telemetry is disabled in this local build: nothing leaves this page.</span></li>
+      <li><strong>Synthetic training data.</strong> All scenarios, tables, names and values are fictional and generated for training. They do not describe any real company, person or incident.</li>
+      <li><strong>Licensing.</strong> The database engine is PGlite 0.6.3 (PostgreSQL compiled to WebAssembly), licensed under the Apache License 2.0: <a href="vendor/PGLITE-LICENSE.txt">vendor/PGLITE-LICENSE.txt</a>.</li>
+    </ul>
+    <p class="community-slot" id="community-slot" hidden>Source code and scenario discussions: <a id="community-link" rel="noopener noreferrer">community repository</a></p>
+    <p class="muted" id="feed-slot" hidden><a href="feed.xml" type="application/atom+xml">Atom feed of scenarios</a></p>
+  </section>
+</footer>
+<script src="vendor/pglite-assets.js"></script>
+<script src="vendor/pglite-bundle.js"></script>
+<script src="scenarios.js"></script>
+<script src="beacon.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

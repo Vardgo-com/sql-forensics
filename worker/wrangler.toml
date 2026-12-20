@@ -1,0 +1,14 @@
+# SQL Forensics anonymous telemetry receiver (Cloudflare Workers + D1 Free tier).
+name = "sql-forensics-telemetry"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Comma-separated exact origins allowed to POST events (your deployed static site origin).
+[vars]
+ALLOWED_ORIGINS = "https://sql-forensics.pages.dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sql-forensics-telemetry"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"

@@ -1,0 +1,11 @@
+SQL Forensics — Third-Party Software Notices
+
+This repository includes vendored browser assets of @electric-sql/pglite (v0.6.3),
+which compiles PostgreSQL to WebAssembly.
+
+- Component: @electric-sql/pglite (0.6.3)
+- Upstream: https://github.com/electric-sql/pglite
+- License: Apache License, Version 2.0
+- Full license text: site/vendor/PGLITE-LICENSE.txt
+
+PostgreSQL itself is distributed under the PostgreSQL License.
