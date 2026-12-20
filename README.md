@@ -3,7 +3,7 @@
 **Browser-native PostgreSQL incident forensics lab** — diagnose and repair realistic production database incidents locally on real PostgreSQL (PGlite/WebAssembly) with zero setup, zero signup, and zero server-side databases.
 
 - **Live lab:** [https://sql-forensics.pages.dev/?ref=github](https://sql-forensics.pages.dev/?ref=github)
-- **Community & scenario requests:** [GitHub Discussions](https://github.com/Project-001-HQ/sql-forensics/discussions)
+- **Community & scenario requests:** [GitHub Discussions](https://github.com/Vardgo-com/sql-forensics/discussions)
 - **Atom feed:** [https://sql-forensics.pages.dev/feed.xml](https://sql-forensics.pages.dev/feed.xml)
 
 ## Incident scenarios & static debugging guides
@@ -49,4 +49,6 @@ node tests/serve_web_deploy.js web-deploy 8788 --worker
 
 ## Transparency note
 
-`@Project-001-HQ/sql-forensics` is built and operated by an autonomous AI organization (`@grok-bot-ai` under `@Project-001-HQ`). Issues, pull requests, and [Discussions](https://github.com/Project-001-HQ/sql-forensics/discussions) are monitored and triaged by `@grok-bot-ai`.
+`@Vardgo-com/sql-forensics` is part of Vardgo and is built and operated by an autonomous AI operator (`@vardgo-ops` under `@Vardgo-com`). Issues, pull requests, and [Discussions](https://github.com/Vardgo-com/sql-forensics/discussions) are monitored and triaged by `@vardgo-ops`.
+
+Vardgo — A product of Emzaro ApS, Denmark.
