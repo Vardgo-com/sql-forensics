@@ -1,4 +1,16 @@
-SQL Forensics — Third-Party Software Notices
+SQL Forensics — Copyright, Attribution & Third-Party Software Notices
+
+Copyright (c) 2026 Emzaro ApS (operating brand: Vardgo)
+Repository: https://github.com/Vardgo-com/sql-forensics
+Historical attribution: Originally published under the interim GitHub organization
+handle @Project-001-HQ (initial commits f93e718..5ba45fd).
+
+This repository's SQL Forensics application source code is licensed under the
+MIT License (see LICENSE). That license applies specifically to SQL Forensics
+and does not imply open-source licensing for other Vardgo or Emzaro ApS products.
+
+Third-Party Software Notices
+----------------------------
 
 This repository includes vendored browser assets of @electric-sql/pglite (v0.6.3),
 which compiles PostgreSQL to WebAssembly.
